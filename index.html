@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Amazing Friend Saii ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floating-hearts"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#message" class="nav-link">Message</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Saii</h1>
+            <p class="hero-subtitle">A beautiful soul, an amazing friend</p>
+            <div class="hero-decoration">
+                <span class="sparkle">✨</span>
+                <span class="heart">💖</span>
+                <span class="sparkle">✨</span>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('message')">
+                Discover More
+            </button>
+        </div>
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="message-section">
+        <div class="container">
+            <div class="message-content">
+                <h2 class="section-title">A Message From The Heart</h2>
+                <div class="message-card">
+                    <div class="message-text">
+                        <p>Dear Saii,</p>
+                        <p>In this beautiful journey of life, some people come into our world like gentle rays of sunshine, bringing warmth, joy, and meaning to everything around them. You are one of those rare, precious souls.</p>
+                        <p>Your kindness touches hearts, your laughter brings light to the darkest days, and your friendship is a treasure beyond measure. You have this incredible ability to make everyone feel special, loved, and valued.</p>
+                        <p>Thank you for being the amazing person you are – for your genuine spirit, your caring heart, and for all the beautiful memories we've shared together.</p>
+                        <p class="signature">With love and appreciation ❤️</p>
+                    </div>
+                    <div class="message-decoration">
+                        <div class="decoration-heart"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Beautiful Memories (to be added by us..)</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Beautiful<br>Memory</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">❤️</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Sweet<br>Moment</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">✨</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Precious<br>Time</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">💖</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Amazing<br>Day</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">🌟</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Wonderful<br>Adventure</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">🦋</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-image">
+                        <span class="placeholder-text">Joyful<br>Celebration</span>
+                        <div class="image-overlay">
+                            <span class="overlay-text">🎉</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Button Section -->
+    <section class="interactive-section">
+        <div class="container">
+            <div class="interactive-content">
+                <h2 class="section-title">Something Special</h2>
+                <p class="interactive-subtitle">Click the button below for a sweet surprise! 💕</p>
+                <button class="special-button" id="special-button">
+                    <span class="button-text">Click Me! ✨</span>
+                    <div class="button-glow"></div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with ❤️ for the most amazing friend, Saii</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close-button" id="close-button">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-heart">💖</div>
+                <h3 class="modal-title">You're amazing, Saii ❤️</h3>
+                <p class="modal-message">Never forget how special and wonderful you are!</p>
+                <div class="modal-sparkles">
+                    <span>✨</span>
+                    <span>💫</span>
+                    <span>🌟</span>
+                    <span>✨</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
